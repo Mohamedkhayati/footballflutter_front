@@ -1,0 +1,24 @@
+name: football_management_app
+description: Football Management Mini-Project Frontend
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0  # For API calls
+  provider: ^6.0.5  # State management
+  shared_preferences: ^2.2.2  # Store JWT token
+  intl: ^0.18.1  # Date formatting for matches
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
